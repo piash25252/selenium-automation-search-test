@@ -1,0 +1,14 @@
+{
+  "name": "selenium-webdriver",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver autumation testing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Md sleep Islam",
+  "license": "ISC",
+  "dependencies": {
+    "selenium-webdriver": "^4.40.0"
+  }
+}
