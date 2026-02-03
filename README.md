@@ -14,10 +14,3 @@ of an eCommerce demo website using **Selenium WebDriver with JavaScript (Node.js
 - Selenium WebDriver
 - Chrome Browser
 
-## 📂 Project Structure
-selenium-search-test/
-├── tests/
-│ └── search.test.js
-├── package.json
-├── .gitignore
-└── README.md
