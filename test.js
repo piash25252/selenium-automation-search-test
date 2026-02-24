@@ -2,6 +2,11 @@ const { Builder, By, Key, Browser } = require("selenium-webdriver");
 
 const driver = new Builder().forBrowser(Browser.CHROME).build();
 
+function getRandomInteger(min,max){
+min = Math.ceil(min);
+max = Math.floor(max);
+return Math.floor(Math.random() * (max-min+1))+min;
+}
 async function runTest() {
   await driver.manage().window().maximize();
   await driver.get("https://demo.evershop.io/");
